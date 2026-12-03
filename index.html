@@ -4,10 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>By the Beach Praia da Rocha</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Onest:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap">
 <meta name="description" content="Apartamento T1 para férias a 700 m da Praia da Rocha, Portimão. Até 4 hóspedes, varanda, condomínio com segurança e estacionamento. Reserve diretamente.">
 <link rel="canonical" href="https://www.bythebeachpraiadarocha.com/">
 <link rel="icon" type="image/png" href="img/favicon.png">
@@ -17,7 +16,7 @@
 <meta property="og:description" content="T1 a 700 m da Praia da Rocha, Portimão. Até 4 hóspedes. Reserve diretamente.">
 <meta property="og:url" content="https://www.bythebeachpraiadarocha.com/">
 <meta property="og:image" content="https://www.bythebeachpraiadarocha.com/img/praia-da-rocha-aerea.jpg">
-<meta name="theme-color" content="#12393d">
+<meta name="theme-color" content="#ffffff">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"VacationRental","name":"By the Beach · Apartamento Praia da Rocha","identifier":"114540/AL","url":"https://www.bythebeachpraiadarocha.com/",
 "additionalType":"Apartment","brand":{"@type":"Brand","name":"By the Beach"},
@@ -33,239 +32,194 @@
 </script>
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <style>
-/* Layout: aerial photo opens the page, then a quiet salt-white column; the sea teal carries the page, the logo's sunset orange appears only on the booking actions. */
 :root{
-  --salt:#f1f5f4; --surface:#ffffff; --ink:#12393d; --ink-soft:#506b6d; --sea:#1d7f90; --sea-wash:#e1eeee;
-  --sun:#d95e22; --sun-ink:#ffffff; --line:rgba(18,57,61,.14); --booked:#dfe5e4; --booked-ink:#8a9c9c;
-  --shade:rgba(8,32,36,.62);
-  --display:"Gloock", "Georgia", "Times New Roman", serif;
-  --body:"Onest", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-  --wrap:1180px; --r:6px;
+  --salt:#ffffff; --surface:#ffffff; --ash:#f6f5f3; --ink:#3d3738; --ink-2:#3d3738; --ink-soft:#8f8b8b; --fog:#a09e9e;
+  --sea:#6f9fb3; --sand:#b6926f; --sea-wash:#eef4f6; --line:#e7e4e1; --line-2:#d6d2ce; --booked:#f6f5f3; --booked-ink:#c3bfbc; --warn:#a8431a;
+  --display:"Jost", "Helvetica Neue", Arial, sans-serif;
+  --body:"Jost", "Helvetica Neue", Arial, sans-serif;
+  --mono:var(--body);
+  --wrap:1060px; --ease:cubic-bezier(.2,.7,.1,1);
 }
+
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --salt:#0c1d1f; --surface:#132a2d; --ink:#e4efed; --ink-soft:#9ab3b2; --sea:#5ab9c9; --sea-wash:#173538;
-  --sun:#ef7f45; --sun-ink:#1a0d06; --line:rgba(228,239,237,.13); --booked:#1d3336; --booked-ink:#5f7b7b; --shade:rgba(4,14,16,.7); color-scheme:dark}}
+  --salt:#151414; --surface:#151414; --ash:#1c1b1b; --ink:#e9e5e3; --ink-2:#e9e5e3; --ink-soft:#a39e9c; --fog:#8a8584;
+  --sea:#8cbccd; --sand:#c9a585; --sea-wash:#1b2427; --line:#2a2827; --line-2:#3a3736; --booked:#1c1b1b; --booked-ink:#5a5655; --warn:#f08a5d; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --salt:#0c1d1f; --surface:#132a2d; --ink:#e4efed; --ink-soft:#9ab3b2; --sea:#5ab9c9; --sea-wash:#173538;
-  --sun:#ef7f45; --sun-ink:#1a0d06; --line:rgba(228,239,237,.13); --booked:#1d3336; --booked-ink:#5f7b7b; --shade:rgba(4,14,16,.7); color-scheme:dark}
+  --salt:#151414; --surface:#151414; --ash:#1c1b1b; --ink:#e9e5e3; --ink-2:#e9e5e3; --ink-soft:#a39e9c; --fog:#8a8584;
+  --sea:#8cbccd; --sand:#c9a585; --sea-wash:#1b2427; --line:#2a2827; --line-2:#3a3736; --booked:#1c1b1b; --booked-ink:#5a5655; --warn:#f08a5d; color-scheme:dark}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{background:var(--salt);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--salt)}
+body{background:var(--salt);color:var(--ink);font-family:var(--body);font-weight:300;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--sea);outline-offset:3px;border-radius:2px}
-.wrap{max-width:var(--wrap);margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.005em}
-h2{font-size:clamp(2rem,4.2vw,3.1rem)}
-.label{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:300;margin:0;color:var(--ink)}
 p{margin:0}
+.caps{text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:400}
 
-/* top bar */
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--salt) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-size:1.15rem}
-.brand img{width:40px;height:40px}
-.nav{display:flex;gap:22px;margin-left:auto;font-size:.93rem}
-.nav a{text-decoration:none;color:var(--ink-soft)}
-.nav a:hover{color:var(--ink)}
-.langs{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.langs button{font:500 .74rem var(--mono);letter-spacing:.06em;background:none;border:0;color:var(--ink-soft);padding:6px 10px;cursor:pointer}
-.langs button[aria-pressed="true"]{background:var(--ink);color:var(--salt)}
-.bar .book{margin-left:4px}
-.bar .wrap > *{flex:none}
-@media (max-width:1100px){.nav{display:none}.langs{margin-left:auto}}
-@media (max-width:420px){.brand span{display:none}}
+/* header */
+.bar{position:sticky;top:0;z-index:40;background:var(--salt);padding-top:env(safe-area-inset-top,0px)}
+.bar .wrap{display:flex;align-items:center;gap:28px;min-height:76px;max-width:1360px}
+.brand{text-decoration:none;font-weight:300;font-size:1.05rem;letter-spacing:.24em;text-transform:lowercase;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:24px}
+.nav a,.bar .book{text-decoration:none;text-transform:uppercase;letter-spacing:.16em;font-size:.7rem;font-weight:400;color:var(--fog);transition:color .3s ease}
+.nav a:hover,.bar .book:hover{color:var(--ink)}
+.langs{display:flex;gap:2px;margin-left:auto}
+.langs button{font:400 .7rem var(--body);letter-spacing:.14em;background:none;border:0;color:var(--fog);cursor:pointer;padding:6px 6px}
+.langs button[aria-pressed="true"]{color:var(--ink)}
+.bar .book{color:var(--ink);margin-left:12px}
+@media (max-width:980px){.nav{display:none}}
+@media (max-width:460px){.brand{font-size:.9rem;letter-spacing:.22em}.bar .wrap{gap:12px}}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 .95rem var(--body);text-decoration:none;border-radius:999px;padding:12px 22px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
-.btn:hover{transform:translateY(-1px)}
-.btn-sun{background:var(--sun);color:var(--sun-ink)}
-.btn-ghost{border-color:currentColor;background:transparent}
-.btn-sm{padding:8px 16px;font-size:.86rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 30px;font:400 .72rem var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);cursor:pointer;transition:background .3s ease,color .3s ease}
+.btn:hover{background:var(--ink);color:var(--salt)}
+.btn-sm{padding:9px 18px}
+.textlink{text-transform:uppercase;letter-spacing:.16em;font-size:.7rem;font-weight:400;text-underline-offset:5px;align-self:flex-start}
 
-/* hero */
-.hero{position:relative;isolation:isolate;color:#fff;background:#0b3a40 url("img/hero-poster.jpg") 60% 50%/cover no-repeat;min-height:clamp(560px,82vh,780px);display:flex;align-items:flex-end;overflow:hidden}
-/* two layers: a dark wash on the reading side, and a floor so the booking bar sits on calm ground */
-.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;z-index:-1;opacity:0;transition:opacity .8s ease}
+/* film, framed like a photograph */
+.hero{position:relative;margin:0 auto;width:calc(100% - 2*max(24px,5vw));max-width:1360px;aspect-ratio:16/8.4;max-height:80vh;background:#cdd5d6 url("img/hero-poster.jpg") 55% 50%/cover no-repeat;overflow:hidden}
+.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%;opacity:0;transition:opacity 1.2s ease}
 .hero-vid.on{opacity:1}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,24,27,.86) 0%,rgba(5,24,27,.62) 38%,rgba(5,24,27,.12) 70%,rgba(5,24,27,0) 100%)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,24,27,.35) 0%,rgba(5,24,27,0) 22%,rgba(5,24,27,0) 55%,rgba(5,24,27,.7) 100%)}
-.hero .wrap{position:relative;z-index:1;width:100%;padding-block:64px 36px;display:flex;flex-direction:column;gap:40px}
-.hero .copy{max-width:600px;display:flex;flex-direction:column;gap:18px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
-.hero .kicker{font:500 .78rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.85);display:flex;align-items:center;gap:10px}
-.hero .kicker::before{content:"";width:28px;height:1px;background:var(--sun)}
-.hero h1{font-size:clamp(2.4rem,4.8vw,4rem);line-height:1.04}
-.hero p{font-size:1.1rem;max-width:46ch;color:rgba(255,255,255,.9)}
-.hero .chips{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.88rem;color:rgba(255,255,255,.85);text-shadow:none}
-.hero .chips span{display:flex;align-items:center;gap:8px}
-.hero .chips span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sun)}
+@media (max-width:760px){.hero{aspect-ratio:4/3.4;max-height:none}}
 
-/* booking bar on the hero */
-.quick{background:var(--surface);color:var(--ink);border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.28);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:stretch;max-width:880px;overflow:hidden}
-.quick .q{display:flex;flex-direction:column;gap:2px;padding:14px 18px;border-right:1px solid var(--line);min-width:0}
-.quick label{font:500 .68rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
-.quick input,.quick select{border:0;background:transparent;padding:2px 0;font-size:1rem;font-weight:500;color:var(--ink);box-shadow:none!important;width:100%}
-.quick .btn{border-radius:0;padding-inline:28px;font-size:1rem}
-@media (max-width:760px){.quick{grid-template-columns:1fr 1fr}.quick .q:nth-child(2){border-right:0}.quick .q:nth-child(3){grid-column:1/-1;border-right:0;border-top:1px solid var(--line)}.quick .btn{grid-column:1/-1;padding-block:14px}
-  .hero::before{background:linear-gradient(180deg,rgba(5,24,27,.12) 0,rgba(5,24,27,.3) 42vw,#05181b 75vw,#05181b 100%)}
-  .hero::after{display:none}
-  .hero{background:#05181b;align-items:flex-start}
-  .hero .wrap{padding-top:calc(75vw - 72px)}
-  .hero-vid{inset:0 0 auto 0;height:75vw;object-position:50% 50%;opacity:1}}
+.mark{display:flex;justify-content:center;padding-block:clamp(48px,7vw,88px) clamp(8px,2vw,24px)}
+.mark img{width:clamp(230px,30vw,340px);height:auto}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .mark img{filter:invert(1) hue-rotate(180deg) brightness(1.15)}}
+:root[data-theme="dark"] .mark img{filter:invert(1) hue-rotate(180deg) brightness(1.15)}
 
-/* facts */
-.facts{border-bottom:1px solid var(--line);background:var(--surface)}
-.facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
-.facts li{padding:22px 16px 20px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
-.facts li:first-child{border-left:0;padding-left:0}
-.facts b{font-family:var(--display);font-weight:400;font-size:1.6rem;line-height:1.1}
-.facts span{font-size:.85rem;color:var(--ink-soft)}
-@media (max-width:900px){.facts ul{grid-template-columns:repeat(3,minmax(0,1fr))}.facts li:nth-child(4){border-left:0;padding-left:0}.facts li:nth-child(n+4){border-top:1px solid var(--line)}}
-@media (max-width:480px){.facts ul{grid-template-columns:repeat(2,minmax(0,1fr))}.facts li{border-left:0!important;padding-left:0!important;border-top:1px solid var(--line)}.facts li:nth-child(-n+2){border-top:0}.facts li:nth-child(even){padding-left:16px!important;border-left:1px solid var(--line)!important}}
+/* the two-column block used by every section */
+section{padding-block:clamp(56px,8vw,104px)}
+.blk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(32px,6vw,72px);align-items:start}
+.blk > .k{grid-column:1/-1;color:var(--ink)}
+.blk .stmt{text-transform:uppercase;font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.45;letter-spacing:.02em;font-weight:300}
+.blk .txt{display:flex;flex-direction:column;gap:14px;font-size:.92rem;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.blk .txt b{font-weight:500}
+@media (max-width:820px){.blk{grid-template-columns:1fr}.blk .txt{text-align:left}}
+.spec{margin:6px 0 0;display:flex;flex-direction:column;gap:2px}
+.spec div{display:flex;gap:8px}
+.spec dt{font-weight:500;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;white-space:nowrap}
+.spec dd{margin:0}
+.amen{margin-top:4px}
+.amen h3{font-weight:500;text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;margin-bottom:2px}
+.amen ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+.amen li{display:inline}
+.amen li:not(:last-child)::after{content:" · ";white-space:pre;color:var(--fog)}
 
-section{padding-block:clamp(64px,9vw,112px)}
-.head{display:flex;flex-direction:column;gap:12px;margin-bottom:40px;max-width:720px}
+/* reveal: one gentle rise, once */
+.rvw .stmt,.rvw .txt{opacity:0;transform:translateY(14px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rvw .txt{transition-delay:.15s}
+.rvw.in .stmt,.rvw.in .txt{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rvw .stmt,.rvw .txt{opacity:1;transform:none}}
 
-/* apartment */
-.apt{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
-.apt .copy{display:flex;flex-direction:column;gap:18px;max-width:60ch}
-.apt .copy p{color:var(--ink)}
-.apt .copy p+p{color:var(--ink-soft)}
-.amen{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px}
-.amen h3{font-size:1.4rem;margin-bottom:16px}
-.amen ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;font-size:.95rem}
-.amen li{display:flex;gap:10px;align-items:baseline}
-.amen li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--sea);transform:translateY(-1px)}
-.amen .al{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media (max-width:860px){.apt{grid-template-columns:1fr}}
-@media (max-width:420px){.amen ul{grid-template-columns:1fr}}
-
-
-/* sticky booking bar (phones) */
-.sbar{display:none}
-@media (max-width:760px){
-  .sbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;align-items:center;gap:12px;
-    padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
-    background:color-mix(in srgb,var(--salt) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);
-    transform:translateY(110%);transition:transform .35s ease}
-  .sbar.on{transform:none}
-  .sbar span{flex:1;min-width:0;font-size:.85rem;color:var(--ink-soft);line-height:1.3}
-  .sbar .btn{flex:none}
-  footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
-}
-/* apartment video */
-.vembed{margin-top:14px;aspect-ratio:16/9;max-width:100%;border-radius:4px;overflow:hidden;background:#05181b}
+/* photographs: two to a row, framed */
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:clamp(36px,5vw,56px)}
+.gallery button{all:unset;cursor:zoom-in;display:block;overflow:hidden;aspect-ratio:4/3;background:var(--ash)}
+.gallery button:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .4s ease}
+.gallery button:hover img{opacity:.9}
+@media (max-width:560px){.gallery{grid-template-columns:1fr}}
+.vembed{margin-top:clamp(12px,2vw,24px);aspect-ratio:16/9;max-width:100%;background:#1a1818}
 .vembed iframe{width:100%;height:100%;border:0;display:block}
-/* gallery */
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(220px,30vw,460px);gap:14px}
-.gallery button{all:unset;cursor:zoom-in;position:relative;overflow:hidden;border-radius:4px;background:var(--sea-wash)}
-.gallery button:focus-visible{outline:2px solid var(--sea);outline-offset:3px}
-.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
-.gallery button:hover img{transform:scale(1.035)}
-.gallery .cap{position:absolute;left:10px;bottom:10px;font:500 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(8,32,36,.55);padding:4px 8px;border-radius:3px}
-.g1{grid-column:span 2;grid-row:span 2}.gw{grid-column:span 2}
-@media (max-width:760px){.gallery{grid-auto-rows:190px;gap:8px}.g1{grid-row:span 1}}
-.lightbox{position:fixed;inset:0;z-index:50;background:rgba(5,16,18,.94);display:flex;align-items:center;justify-content:center;padding:max(56px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(56px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
-.lightbox img{max-height:100%;max-width:min(1400px,100%);object-fit:contain;border-radius:3px}
-.lightbox button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+
+.lightbox{position:fixed;inset:0;z-index:60;background:rgba(255,255,255,.97);display:flex;align-items:center;justify-content:center;padding:max(56px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(56px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lightbox img{max-height:100%;max-width:min(1400px,100%);object-fit:contain}
+.lightbox button{position:absolute;background:none;color:var(--ink);border:0;width:46px;height:46px;font-size:1.6rem;font-weight:200;cursor:pointer}
 .lb-close{top:calc(12px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px))}
 .lb-prev{left:calc(12px + env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%)}
 .lb-next{right:calc(12px + env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%)}
-.lb-count{position:absolute;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font:400 .75rem var(--mono);color:rgba(255,255,255,.7);letter-spacing:.1em}
+.lb-count{position:absolute;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--fog)}
 
-/* availability */
-.avail{background:var(--surface);border-block:1px solid var(--line)}
-.cal-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(24px,4vw,48px);align-items:start}
+/* calendar */
+.cal-wrap{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:clamp(24px,4vw,56px);align-items:start;margin-top:clamp(36px,5vw,56px)}
 @media (max-width:900px){.cal-wrap{grid-template-columns:1fr}}
-.cal-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
-.cal-nav button{background:none;border:1px solid var(--line);color:var(--ink);width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:1.1rem}
-.cal-nav button:disabled{opacity:.35;cursor:default}
+.cal-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cal-nav button{background:none;border:0;color:var(--ink);width:40px;height:40px;cursor:pointer;font-size:1.2rem;font-weight:200}
+.cal-nav button:disabled{opacity:.3;cursor:default}
+.cal-nav .label{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--fog)}
 .months{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
 @media (max-width:640px){.months{grid-template-columns:1fr}.months .month:nth-child(2){display:none}}
-.month h3{font-size:1.35rem;margin-bottom:12px;text-transform:capitalize}
-.grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
-.dow{font:500 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);text-align:center;padding-bottom:6px}
-.day{aspect-ratio:1;max-width:100%;border:0;background:transparent;color:var(--ink);font:500 .92rem var(--body);font-variant-numeric:tabular-nums;border-radius:4px;cursor:pointer;position:relative}
+.month h3{margin-bottom:12px;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.grid7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.dow{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--fog);text-align:center;padding-bottom:8px}
+.day{aspect-ratio:1;max-width:100%;border:0;background:transparent;color:var(--ink);font:300 .9rem var(--body);font-variant-numeric:tabular-nums;border-radius:0;cursor:pointer;position:relative}
 .day:hover:not(:disabled){background:var(--sea-wash)}
 .day:disabled{cursor:default;color:var(--booked-ink)}
-.day.past{opacity:.4}
-.day.booked{background:var(--booked);color:var(--booked-ink);text-decoration:line-through;text-decoration-thickness:1px}
-.day.in-range{background:var(--sea-wash);border-radius:0}
-.day.sel{background:var(--sea);color:var(--surface)}
-.day.today::after{content:"";position:absolute;left:50%;bottom:5px;width:4px;height:4px;border-radius:50%;background:var(--sun);transform:translateX(-50%)}
-.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;font-size:.84rem;color:var(--ink-soft)}
-.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
-.pick{border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:16px;background:var(--salt)}
+.day.past{opacity:.45}
+.day.booked{color:var(--booked-ink);text-decoration:line-through;text-decoration-thickness:1px}
+.day.in-range{background:var(--sea-wash)}
+.day.sel{background:var(--ink);color:var(--salt)}
+.day.today{box-shadow:inset 0 -1px 0 var(--sand)}
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:20px;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fog)}
+.legend i{display:inline-block;width:10px;height:10px;vertical-align:0;margin-right:8px}
+.pick{border-top:1px solid var(--line-2);padding-top:16px;display:flex;flex-direction:column;gap:14px}
 .pick dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.pick dt{font:500 .68rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
-.pick dd{margin:2px 0 0;font-family:var(--display);font-size:1.3rem;font-variant-numeric:tabular-nums}
-.pick .nights{font-size:.92rem;color:var(--ink-soft);min-height:1.5em}
-.pick .warn{color:var(--sun);font-size:.9rem}
+.pick dt{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fog)}
+.pick dd{margin:4px 0 0;font-size:1rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.pick .nights{font-size:.85rem;color:var(--ink-soft);min-height:1.5em}
+.pick .warn{color:var(--warn);font-size:.85rem}
 .pick .btn{width:100%}
-.pick .upd{font-size:.78rem;color:var(--ink-soft)}
-.linkbtn{background:none;border:0;padding:0;color:var(--ink-soft);text-decoration:underline;cursor:pointer;font:inherit;font-size:.85rem;align-self:flex-start}
+.pick .upd{font-size:.72rem;color:var(--fog)}
+.linkbtn{background:none;border:0;padding:0;color:var(--fog);text-decoration:underline;cursor:pointer;font:inherit;font-size:.8rem;align-self:flex-start}
 
 /* form */
-.book-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,80px);align-items:start}
-@media (max-width:860px){.book-grid{grid-template-columns:1fr}}
-.book-side{display:flex;flex-direction:column;gap:18px;max-width:46ch}
-.book-side p{color:var(--ink-soft)}
-.steps{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:14px;counter-reset:s}
-.steps li{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:.95rem;counter-increment:s}
-.steps li::before{content:counter(s);font:500 .78rem var(--mono);width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--sea)}
-#form{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3.5vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+#form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;margin-top:4px}
+.f{display:flex;flex-direction:column;gap:2px;min-width:0}
 .f.full{grid-column:1/-1}
 @media (max-width:520px){#form{grid-template-columns:1fr}}
-label{font-size:.86rem;font-weight:500}
-label small{font-weight:400;color:var(--ink-soft)}
-input,select,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--salt);border:1px solid var(--line);border-radius:4px;padding:11px 12px;width:100%;min-width:0}
-textarea{min-height:120px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sea);box-shadow:0 0 0 3px color-mix(in srgb,var(--sea) 20%,transparent)}
+label{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fog);font-weight:400}
+label small{font-size:inherit;color:var(--fog)}
+input,select,textarea{font:inherit;font-size:.95rem;font-weight:300;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line-2);border-radius:0;padding:8px 0;width:100%;min-width:0}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--ink)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.consent{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--ink-soft)}
-.consent input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--sea)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.8rem;letter-spacing:0;text-transform:none;color:var(--ink-soft)}
+.consent input{width:16px;height:16px;flex:none;margin-top:3px;accent-color:var(--ink);border:0;padding:0}
 .form-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between}
-.status{font-size:.92rem}
-.status.ok{color:var(--sea)}.status.err{color:var(--sun)}
-.sent{grid-column:1/-1;display:flex;flex-direction:column;gap:10px;padding-block:20px}
-.sent h3{font-size:1.8rem}
+.status{font-size:.85rem}
+.status.ok{color:var(--sea)}.status.err{color:var(--warn)}
+.sent{grid-column:1/-1;display:flex;flex-direction:column;gap:10px;padding-block:12px}
+.sent h3{font-size:1rem;text-transform:uppercase;letter-spacing:.18em}
 
-/* location */
-.loc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
-@media (max-width:860px){.loc{grid-template-columns:1fr}}
-.dist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.dist li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.dist span:last-child{font-family:var(--mono);font-size:.88rem;color:var(--ink-soft);white-space:nowrap;font-variant-numeric:tabular-nums}
-.addr{display:flex;flex-direction:column;gap:14px}
-.addr address{font-style:normal;font-family:var(--display);font-size:1.5rem;line-height:1.25}
-.loc-photo{border-radius:4px;overflow:hidden;aspect-ratio:16/10;max-width:100%}
-.loc-photo{position:relative;background:#0b3a40}
-.loc-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity 1.2s ease}
+/* contacts / location */
+.addr address{font-style:normal}
+.dist{list-style:none;margin:0;padding:0}
+.dist li{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px solid var(--line)}
+.dist span:last-child{color:var(--ink-soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.small{font-size:.78rem;color:var(--fog)}
+.locfig{margin:clamp(36px,5vw,56px) 0 0}
+.loc-photo{position:relative;aspect-ratio:16/8;max-width:100%;width:100%;overflow:hidden;background:var(--ash)}
+.loc-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity 1.4s ease}
 .loc-photo img.on{opacity:1}
-.loc-cap{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#fff;background:linear-gradient(180deg,rgba(5,24,27,0),rgba(5,24,27,.7));transition:opacity .6s ease}
+.loc-cap{display:block;margin-top:12px;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--fog)}
+@media (max-width:760px){.loc-photo{aspect-ratio:4/3}}
 
-footer{background:var(--ink);color:var(--salt);padding-block:48px calc(36px + env(safe-area-inset-bottom,0px))}
-footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:start}
-footer img{width:76px;height:76px}
-footer .cols{display:flex;flex-wrap:wrap;gap:12px 40px;font-size:.92rem}
-footer .cols div{display:flex;flex-direction:column;gap:6px}
-footer .label{color:color-mix(in srgb,var(--salt) 60%,transparent)}
-footer a{text-decoration:none;opacity:.9}
-footer a:hover{opacity:1;text-decoration:underline}
-footer .credit{font-size:.8rem;opacity:.65;text-align:right;max-width:24ch}
-@media (max-width:760px){footer .wrap{grid-template-columns:1fr}footer .credit{text-align:left}}
+footer{padding-block:48px calc(40px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;text-align:center;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fog)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+
+.sbar{display:none}
+@media (max-width:760px){
+  .sbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;align-items:center;gap:12px;
+    padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+    background:var(--salt);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s ease}
+  .sbar.on{transform:none}
+  .sbar span{flex:1;min-width:0;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fog);line-height:1.5}
+  .sbar .btn{flex:none;background:var(--ink);color:var(--salt)}
+  footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+}
+
 </style>
 </head>
 <body>
-<header class="bar">
+<header class="bar" id="bar">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/logo.png" alt="" width="40" height="40"><span>By the Beach</span></a>
+    <a class="brand" href="#top">By the Beach</a>
     <nav class="nav" aria-label="Secções">
       <a href="#apartamento" data-i="nav_apt">O apartamento</a>
-      <a href="#fotos" data-i="nav_photos">Fotos</a>
+      <a href="#fotografias" data-i="nav_photos">Fotos</a>
       <a href="#disponibilidade" data-i="nav_avail">Disponibilidade</a>
       <a href="#localizacao" data-i="nav_loc">Localização</a>
     </nav>
@@ -274,53 +228,36 @@ footer .credit{font-size:.8rem;opacity:.65;text-align:right;max-width:24ch}
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
       <button type="button" data-lang="es" aria-pressed="false">ES</button>
     </div>
-    <a class="btn btn-sun btn-sm book" href="#reservar" data-i="nav_book">Reservar</a>
+    <a class="book" href="#reservar" data-i="nav_book">Reservar</a>
   </div>
 </header>
 
 <main id="top">
   <div class="hero">
     <video class="hero-vid" muted loop playsinline preload="none" aria-hidden="true" poster="img/hero-poster.jpg"></video>
-    <div class="wrap">
-      <div class="copy">
-        <span class="kicker" data-i="hero_k">Praia da Rocha · Portimão</span>
-        <h1 data-i="hero_t">Um T1 a sete minutos a pé da Praia da Rocha</h1>
-        <p data-i="hero_p">Apartamento de férias em Portimão, num condomínio fechado com segurança 24 horas e estacionamento. Areal, restaurantes e marina, tudo a pé.</p>
-        <div class="chips"><span data-i="chip1">Reserva direta, sem comissões</span><span data-i="chip2">Até 4 hóspedes</span><span data-i="chip3">Estacionamento incluído</span></div>
-      </div>
-      <form class="quick" id="quick" aria-label="Ver disponibilidade">
+  </div>
+  <div class="mark"><img src="img/logo-bythebeach.svg" alt="By the Beach · Praia da Rocha, Portimão" width="720" height="330"></div>
+  <div hidden><form class="quick" id="quick" aria-label="Ver disponibilidade">
         <div class="q"><label for="qIn" data-i="ci">Entrada</label><input id="qIn" type="date"></div>
         <div class="q"><label for="qOut" data-i="co">Saída</label><input id="qOut" type="date"></div>
         <div class="q"><label for="qGuests" data-i="fl_guests">Hóspedes</label><select id="qGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
-        <button class="btn btn-sun" type="submit" data-i="q_go">Ver disponibilidade</button>
-      </form>
-    </div>
-  </div>
-
-  <div class="facts">
-    <div class="wrap">
-      <ul>
-        <li><b>46 m²</b><span data-i="f_area">de área útil</span></li>
-        <li><b>4</b><span data-i="f_guests">hóspedes no máximo</span></li>
-        <li><b>1 + 1</b><span data-i="f_beds">cama de casal e sofá-cama</span></li>
-        <li><b>1</b><span data-i="f_bath">casa de banho com banheira</span></li>
-        <li><b data-i="f_terr_b">Varanda</b><span data-i="f_terr">pequena, com jardim vertical</span></li>
-        <li><b>700 m</b><span data-i="f_beach">até ao areal</span></li>
-      </ul>
-    </div>
-  </div>
+        <button class="btn" type="submit" data-i="q_go">Ver disponibilidade</button>
+      </form></div>
 
   <section id="apartamento">
-    <div class="wrap apt">
-      <div class="copy">
-        <span class="label" data-i="apt_l">O apartamento</span>
-        <h2 data-i="apt_t">Sala com luz, quarto sossegado e uma pequena varanda para o fim do dia</h2>
-        <p data-i="apt_p1">A sala abre-se para a cozinha e tem mesa de jantar para dois e um sofá de canto que se transforma em cama. O quarto tem cama de casal e porta direta para uma pequena varanda, onde cabem duas cadeiras e uma mesa baixa, com um jardim vertical que dá privacidade.</p>
-        <p data-i="apt_p2">A cozinha está equipada para refeições a sério: fogão, frigorífico com congelador, micro-ondas, torradeira e chaleira. O apartamento tem ainda máquina de lavar roupa, e a roupa de cama e as toalhas estão incluídas. Berço de viagem disponível a pedido.</p>
-      </div>
-      <aside class="amen">
-        <h3 data-i="am_t">O que encontra</h3>
-        <ul>
+    <div class="wrap blk rvw">
+      <h2 class="k caps" data-i="apt_t">O apartamento</h2>
+      <p class="stmt" data-i="apt_s">Um T1 a 700 metros da Praia da Rocha, num condomínio privado em Portimão.</p>
+      <div class="txt">
+        <p data-i="apt_p">Sala e cozinha em open space, quarto de casal, casa de banho com banheira e uma varanda mobilada com jardim vertical. O condomínio tem segurança 24 horas e estacionamento.</p>
+        <dl class="spec">
+          <div><dt data-i="sp_area">Área</dt><dd data-i="sp_area_v">46 m²</dd></div>
+          <div><dt data-i="sp_cap">Capacidade</dt><dd data-i="sp_cap_v">até 4 hóspedes</dd></div>
+          <div><dt data-i="sp_beds">Camas</dt><dd data-i="sp_beds_v">1 cama de casal e 1 sofá-cama</dd></div>
+          <div><dt data-i="sp_bath">Casa de banho</dt><dd data-i="sp_bath_v">1, com banheira</dd></div>
+          <div><dt data-i="sp_al">Registo AL</dt><dd>114540/AL</dd></div>
+        </dl>
+        <div class="amen"><h3 data-i="am_t">Comodidades</h3><ul>
           <li data-i="am1">Wi-Fi</li>
           <li data-i="am2">Televisão</li>
           <li data-i="am3">Cozinha equipada</li>
@@ -333,29 +270,24 @@ footer .credit{font-size:.8rem;opacity:.65;text-align:right;max-width:24ch}
           <li data-i="am10">Segurança 24 h</li>
           <li data-i="am11">Roupa de cama e toalhas</li>
           <li data-i="am12">Berço a pedido</li>
-        </ul>
-        <div class="al"><span class="label" data-i="al_l">Registo de Alojamento Local</span><span class="label" style="color:var(--ink)">114540/AL</span></div>
-      </aside>
+        </ul></div>
+      </div>
     </div>
   </section>
 
-  <section id="fotos" style="padding-top:0">
+  <section id="fotografias" style="padding-top:0">
     <div class="wrap">
-      <div class="head">
-        <span class="label" data-i="ph_l">Fotografias</span>
-        <h2 data-i="ph_t">Cada divisão, tal como a vai encontrar</h2>
-      </div>
       <div class="gallery" id="gallery"></div>
       <div class="vembed"><iframe src="https://www.youtube-nocookie.com/embed/nQ-zt366-dY?rel=0&amp;modestbranding=1&amp;playsinline=1" title="By the Beach · Praia da Rocha" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
     </div>
   </section>
 
-  <section id="disponibilidade" class="avail">
+  <section id="disponibilidade">
     <div class="wrap">
-      <div class="head">
-        <span class="label" data-i="av_l">Disponibilidade</span>
-        <h2 data-i="av_t">Escolha a data de entrada e a data de saída</h2>
-        <p style="color:var(--ink-soft)" data-i="av_p">Os dias riscados já estão reservados. Toque num dia livre para a entrada e noutro para a saída; as datas passam para o pedido de reserva.</p>
+      <div class="blk rvw">
+        <h2 class="k caps" data-i="av_t">Disponibilidade</h2>
+        <p class="stmt" data-i="av_s">Escolha as datas da sua estadia.</p>
+        <div class="txt"><p data-i="av_p">Selecione a data de entrada e a data de saída.</p></div>
       </div>
       <div class="cal-wrap">
         <div>
@@ -368,7 +300,7 @@ footer .credit{font-size:.8rem;opacity:.65;text-align:right;max-width:24ch}
           <div class="legend">
             <span><i style="background:var(--surface);border:1px solid var(--line)"></i><span data-i="lg_free">Livre</span></span>
             <span><i style="background:var(--booked)"></i><span data-i="lg_booked">Reservado</span></span>
-            <span><i style="background:var(--sea)"></i><span data-i="lg_sel">A sua escolha</span></span>
+            <span><i style="background:var(--ink)"></i><span data-i="lg_sel">A sua escolha</span></span>
           </div>
         </div>
         <aside class="pick" aria-live="polite">
@@ -377,7 +309,7 @@ footer .credit{font-size:.8rem;opacity:.65;text-align:right;max-width:24ch}
             <div><dt data-i="co">Saída</dt><dd id="pickOut">—</dd></div>
           </dl>
           <p class="nights" id="pickNights"></p>
-          <a class="btn btn-sun" href="#reservar" id="pickGo" data-i="pick_go">Pedir reserva para estas datas</a>
+          <a class="btn" href="#reservar" id="pickGo" data-i="pick_go">Pedir reserva para estas datas</a>
           <button type="button" class="linkbtn" id="pickClear" data-i="pick_clear">Limpar datas</button>
           <p class="upd" id="upd"></p>
         </aside>
@@ -386,18 +318,12 @@ footer .credit{font-size:.8rem;opacity:.65;text-align:right;max-width:24ch}
   </section>
 
   <section id="reservar">
-    <div class="wrap book-grid">
-      <div class="book-side">
-        <span class="label" data-i="bk_l">Pedido de reserva</span>
-        <h2 data-i="bk_t">Fale diretamente connosco</h2>
-        <p data-i="bk_p">Reservar diretamente evita as comissões das plataformas. Envie o pedido e respondemos com o preço final para as suas datas.</p>
-        <ol class="steps">
-          <li data-i="st1">Envia o pedido com as datas e o número de pessoas.</li>
-          <li data-i="st2">Respondemos por e-mail com disponibilidade confirmada e preço.</li>
-          <li data-i="st3">A reserva fica garantida com o pagamento do sinal.</li>
-        </ol>
-      </div>
-      <form id="form" novalidate>
+    <div class="wrap blk rvw">
+      <h2 class="k caps" data-i="bk_t">Reservas</h2>
+      <p class="stmt" data-i="bk_s">Reserve diretamente, sem comissões de intermediários.</p>
+      <div class="txt">
+        <p data-i="bk_p">Indique as datas e o número de hóspedes. Confirmamos a disponibilidade e o valor da estadia por e-mail; a reserva fica garantida com o pagamento de um sinal.</p>
+        <form id="form" novalidate>
         <div class="f"><label for="name" data-i="fl_name">Nome</label><input id="name" name="name" autocomplete="name" required></div>
         <div class="f"><label for="email" data-i="fl_email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
         <div class="f"><label for="phone"><span data-i="fl_phone">Telefone</span> <small data-i="opt">(opcional)</small></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
@@ -410,59 +336,59 @@ footer .credit{font-size:.8rem;opacity:.65;text-align:right;max-width:24ch}
         <label class="consent f full" for="consent"><input id="consent" type="checkbox" required><span data-i="consent">Aceito que os dados deste formulário sejam usados apenas para responder ao meu pedido.</span></label>
         <div class="form-foot">
           <span class="status" id="status" role="status"></span>
-          <button class="btn btn-sun" type="submit" id="send" data-i="send">Enviar pedido</button>
+          <button class="btn" type="submit" id="send" data-i="send">Enviar pedido</button>
         </div>
       </form>
+      </div>
     </div>
   </section>
 
-  <section id="localizacao" class="avail">
-    <div class="wrap loc">
-      <div class="addr">
-        <span class="label" data-i="lc_l">Localização</span>
-        <h2 data-i="lc_t">Entre a praia e a marina, no lado de Portimão</h2>
-        <address>Condomínio Clube Praia da Rocha III<br>Avenida das Comunidades Lusíadas, 1<br>8500-801 Portimão</address>
-        <p style="color:var(--ink-soft)" data-i="lc_p">Rua tranquila, a poucos minutos do passeio marítimo da Praia da Rocha. Supermercado, restaurantes e farmácia nas imediações.</p>
-        <div><a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Condom%C3%ADnio%20Clube%20Praia%20da%20Rocha%20III%2C%20Portim%C3%A3o&amp;query_place_id=ChIJew6mu_woGw0RRreBpGg3ouk" target="_blank" rel="noopener" data-i="lc_map">Abrir no Google Maps</a></div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:24px">
-        <ul class="dist">
+  <section id="localizacao">
+    <div class="wrap">
+      <div class="blk rvw">
+        <h2 class="k caps" data-i="lc_t">Localização</h2>
+        <p class="stmt" data-i="lc_s">Condomínio Clube Praia da Rocha III, Portimão.</p>
+        <div class="txt addr">
+          <address>Avenida das Comunidades Lusíadas, 1<br>8500-801 Portimão</address>
+          <p data-i="lc_p">A 700 metros do areal da Praia da Rocha, com comércio, restauração e farmácia nas proximidades.</p>
+          <ul class="dist">
           <li><span data-i="d1">Praia da Rocha</span><span>700 m</span></li>
-          <li><span data-i="d2">Marina de Portimão</span><span data-i="d_approx">≈ 1,3 km</span></li>
-          <li><span data-i="d3">Fortaleza de Santa Catarina</span><span>≈ 1,5 km</span></li>
-          <li><span data-i="d4">Praia dos Três Castelos</span><span>≈ 1,8 km</span></li>
-          <li><span data-i="d5">Centro de Portimão</span><span>≈ 2,5 km</span></li>
-          <li><span data-i="d6">Aeroporto de Faro</span><span>≈ 70 km</span></li>
+          <li><span data-i="d2">Marina de Portimão</span><span>1,3 km</span></li>
+          <li><span data-i="d3">Fortaleza de Santa Catarina</span><span>1,5 km</span></li>
+          <li><span data-i="d4">Praia dos Três Castelos</span><span>1,8 km</span></li>
+          <li><span data-i="d5">Centro de Portimão</span><span>2,5 km</span></li>
+          <li><span data-i="d6">Aeroporto de Faro</span><span>70 km</span></li>
         </ul>
+          <p class="small" data-i="d_note">Distâncias aproximadas.</p>
+          <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Condom%C3%ADnio%20Clube%20Praia%20da%20Rocha%20III%2C%20Portim%C3%A3o&amp;query_place_id=ChIJew6mu_woGw0RRreBpGg3ouk" target="_blank" rel="noopener" data-i="lc_map">Abrir no Google Maps</a>
+        </div>
+      </div>
+      <figure class="locfig">
         <div class="loc-photo" id="locShow">
           <img src="img/loc-condominio.jpg" alt="" data-cap="lc1" loading="lazy" class="on">
           <img src="img/loc-praia.jpg" alt="" data-cap="lc2" loading="lazy">
           <img src="img/loc-tres-castelos.jpg" alt="" data-cap="lc3" loading="lazy">
           <img src="img/loc-portimao.jpg" alt="" data-cap="lc4" loading="lazy">
           <img src="img/praia-da-rocha-aerea.jpg" alt="" data-cap="lc5" loading="lazy">
-          <span class="loc-cap" id="locCap" data-i="lc1"></span>
         </div>
-      </div>
+        <figcaption class="loc-cap" id="locCap" data-i="lc1"></figcaption>
+      </figure>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <img src="img/logo.png" alt="" width="76" height="76">
-    <div class="cols">
-      <div><span class="label" data-i="ft_also">Também em</span>
-        <a href="https://www.airbnb.pt/rooms/746982117029526849" target="_blank" rel="noopener">Airbnb</a>
-        <a href="https://www.booking.com/hotel/pt/flh-portimao-modest-flat-with-terrace.html" target="_blank" rel="noopener">Booking.com</a></div>
-      <div><span class="label" data-i="ft_follow">Siga-nos</span>
-        <a href="https://www.facebook.com/bythebeachpraiadarocha" target="_blank" rel="noopener">Facebook</a></div>
-      <div><span class="label">AL</span><span>114540/AL</span></div>
-    </div>
-    <p class="credit"><span data-i="ft_credit">Fotografia aérea e site por</span> <a href="https://www.eagleviewportugal.com" target="_blank" rel="noopener">Eagleview</a></p>
+    <span>By the Beach</span>
+    <span data-i="ft_al">AL 114540/AL</span>
+    <a href="https://www.airbnb.pt/rooms/746982117029526849" target="_blank" rel="noopener">Airbnb</a>
+    <a href="https://www.booking.com/hotel/pt/flh-portimao-modest-flat-with-terrace.html" target="_blank" rel="noopener">Booking.com</a>
+    <a href="https://www.facebook.com/bythebeachpraiadarocha" target="_blank" rel="noopener">Facebook</a>
+    <span><span data-i="ft_credit">Fotografia aérea e site:</span> <a href="https://www.eagleviewportugal.com" target="_blank" rel="noopener">Eagleview</a></span>
   </div>
 </footer>
 
-<div class="sbar" id="sbar"><span data-i="sb_t">Reserva direta, sem comissões</span><a class="btn btn-sun btn-sm" href="#reservar" data-i="sb_b">Ver datas e reservar</a></div>
+<div class="sbar" id="sbar"><span data-i="sb_t">Reserva direta, sem comissões</span><a class="btn btn-sm" href="#reservar" data-i="sb_b">Reservar</a></div>
 <div class="lightbox" id="lb" hidden role="dialog" aria-modal="true" aria-label="Fotografia">
   <img id="lbImg" alt="">
   <button type="button" class="lb-close" id="lbClose" aria-label="Fechar">×</button>
@@ -472,81 +398,76 @@ footer .credit{font-size:.8rem;opacity:.65;text-align:right;max-width:24ch}
 </div>
 
 <script id="fallback-availability" type="application/json">
-{"atualizado":"2026-11-05","ocupado":[{"de":"2026-11-01","ate":"2027-06-28"}]}
+{"atualizado": "2026-12-03", "ocupado": [{"de": "2026-09-05", "ate": "2027-06-28"}]}
 </script>
 <script>
-/* ------------------------------------------------------------------
-   CONFIGURAÇÃO
-   WEB3FORMS_KEY: chave criada em web3forms.com com o e-mail
-   marco_fernandes@me.com. O e-mail nunca aparece no site; o
-   Web3Forms entrega os pedidos na caixa associada à chave.
-------------------------------------------------------------------- */
+
 const WEB3FORMS_KEY = "84d9ae42-f320-4b61-aaea-7b4e9ee98248";
 const AVAILABILITY_URL = "disponibilidade.json";
 
 const T = {
-pt:{sb_t:"Reserva direta, sem comissões",sb_b:"Ver datas e reservar",lc1:"Condomínio Clube Praia da Rocha III",lc2:"Praia da Rocha",lc3:"Praia dos Três Castelos",lc4:"Portimão, o rio e a marina",lc5:"Praia da Rocha e a marina",hero_k:"Praia da Rocha · Portimão",chip1:"Reserva direta, sem comissões",chip2:"Até 4 hóspedes",chip3:"Estacionamento incluído",q_go:"Ver disponibilidade",nav_apt:"O apartamento",nav_photos:"Fotos",nav_avail:"Disponibilidade",nav_loc:"Localização",nav_book:"Reservar",
-hero_t:"Um T1 a sete minutos a pé da Praia da Rocha",hero_p:"Apartamento de férias em Portimão, num condomínio fechado com segurança 24 horas e estacionamento. Areal, restaurantes e marina, tudo a pé.",hero_c1:"Ver datas livres",hero_c2:"Ver fotografias",
+pt:{lc_s:"Condomínio Clube Praia da Rocha III, Portimão.",bk_s:"Reserve diretamente, sem comissões de intermediários.",av_s:"Escolha as datas da sua estadia.",apt_s:"Um T1 a 700 metros da Praia da Rocha, num condomínio privado em Portimão.",ft_al:"AL 114540/AL",ch3_p:"Mobilada, com jardim vertical.",ch3_t:"Varanda",ch2_p:"Cama de casal, com saída para a varanda.",ch2_t:"Quarto",ch1_p:"Open space com mesa de refeições e sofá-cama.",ch1_t:"Sala e cozinha",sp_al:"Registo AL",sp_beach_v:"700 m",sp_beach:"Praia",sp_out_v:"Varanda mobilada com jardim vertical",sp_out:"Exterior",sp_bath_v:"1, com banheira",sp_bath:"Casa de banho",sp_beds_v:"1 cama de casal e 1 sofá-cama",sp_beds:"Camas",sp_cap_v:"até 4 hóspedes",sp_cap:"Capacidade",sp_area_v:"46 m²",sp_area:"Área",apt_p:"Sala e cozinha em open space, quarto de casal, casa de banho com banheira e uma varanda mobilada com jardim vertical. O condomínio tem segurança 24 horas e estacionamento.",hero_s:"Apartamento T1 na Praia da Rocha, Portimão",d_note:"Distâncias aproximadas.",apt_p0:"São 46 m² para quatro pessoas no máximo: cama de casal no quarto e sofá-cama na sala. A casa de banho tem banheira.",sb_t:"Reserva direta, sem comissões",sb_b:"Reservar",lc1:"Condomínio Clube Praia da Rocha III",lc2:"Praia da Rocha",lc3:"Praia dos Três Castelos",lc4:"Portimão, o rio e a marina",lc5:"Praia da Rocha e a marina",hero_k:"Praia da Rocha · Portimão",chip1:"Reserva direta, sem comissões",chip2:"Até 4 hóspedes",chip3:"Estacionamento incluído",q_go:"Ver disponibilidade",nav_apt:"O apartamento",nav_photos:"Fotos",nav_avail:"Disponibilidade",nav_loc:"Localização",nav_book:"Reservar",
+hero_t:"By the Beach",hero_p:"Fica no Condomínio Clube Praia da Rocha III, em Portimão, com segurança 24 horas e estacionamento. Até à praia, aos restaurantes e à marina vai-se a pé.",hero_c1:"Reservar",hero_c2:"Ver disponibilidade",
 f_area:"de área útil",f_guests:"hóspedes no máximo",f_beds:"cama de casal e sofá-cama",f_bath:"casa de banho com banheira",f_terr_b:"Varanda",f_terr:"pequena, com jardim vertical",f_beach:"até ao areal",
-apt_l:"O apartamento",apt_t:"Sala com luz, quarto sossegado e uma pequena varanda para o fim do dia",
-apt_p1:"A sala abre-se para a cozinha e tem mesa de jantar para dois e um sofá de canto que se transforma em cama. O quarto tem cama de casal e porta direta para uma pequena varanda, onde cabem duas cadeiras e uma mesa baixa, com um jardim vertical que dá privacidade.",
-apt_p2:"A cozinha está equipada para refeições a sério: fogão, frigorífico com congelador, micro-ondas, torradeira e chaleira. O apartamento tem ainda máquina de lavar roupa, e a roupa de cama e as toalhas estão incluídas. Berço de viagem disponível a pedido.",
-am_t:"O que encontra",am1:"Wi-Fi",am2:"Televisão",am3:"Cozinha equipada",am4:"Máquina de lavar roupa",am5:"Banheira",am6:"Secador de cabelo",am7:"Ferro de engomar",am8:"Varanda mobilada",am9:"Estacionamento",am10:"Segurança 24 h",am11:"Roupa de cama e toalhas",am12:"Berço a pedido",al_l:"Registo de Alojamento Local",
-ph_l:"Fotografias",ph_t:"Cada divisão, tal como a vai encontrar",
-av_l:"Disponibilidade",av_t:"Escolha a data de entrada e a data de saída",av_p:"Os dias riscados já estão reservados. Toque num dia livre para a entrada e noutro para a saída; as datas passam para o pedido de reserva.",
+apt_l:"O apartamento",apt_t:"O apartamento",
+apt_p1:"A sala é aberta para a cozinha, com mesa para duas pessoas e um sofá de canto que dá cama. Do quarto sai-se para a varanda, pequena, onde cabem duas cadeiras e uma mesa baixa; o jardim vertical tapa a vista dos vizinhos.",
+apt_p2:"Na cozinha há fogão, frigorífico com congelador, micro-ondas, torradeira e chaleira. Há também máquina de lavar roupa. A roupa de cama e as toalhas estão incluídas, e há berço de viagem se pedir.",
+am_t:"Comodidades",am1:"Wi-Fi",am2:"Televisão",am3:"Cozinha equipada",am4:"Máquina de lavar roupa",am5:"Banheira",am6:"Secador de cabelo",am7:"Ferro de engomar",am8:"Varanda mobilada",am9:"Estacionamento",am10:"Segurança 24 h",am11:"Roupa de cama e toalhas",am12:"Berço a pedido",al_l:"Registo de Alojamento Local",
+ph_l:"Fotografias",ph_t:"Fotografias",
+av_l:"Disponibilidade",av_t:"Disponibilidade",av_p:"Selecione a data de entrada e a data de saída.",
 lg_free:"Livre",lg_booked:"Reservado",lg_sel:"A sua escolha",ci:"Entrada",co:"Saída",pick_go:"Pedir reserva para estas datas",pick_clear:"Limpar datas",
 pick_hint:"Escolha o dia de entrada no calendário.",pick_hint2:"Agora escolha o dia de saída.",nights1:"noite",nightsN:"noites",clash:"Há noites reservadas pelo meio. Escolha outro período.",upd:"Calendário atualizado a",
-bk_l:"Pedido de reserva",bk_t:"Fale diretamente connosco",bk_p:"Reservar diretamente evita as comissões das plataformas. Envie o pedido e respondemos com o preço final para as suas datas.",
+bk_l:"Pedido de reserva",bk_t:"Reservas",bk_p:"Indique as datas e o número de hóspedes. Confirmamos a disponibilidade e o valor da estadia por e-mail; a reserva fica garantida com o pagamento de um sinal.",
 st1:"Envia o pedido com as datas e o número de pessoas.",st2:"Respondemos por e-mail com disponibilidade confirmada e preço.",st3:"A reserva fica garantida com o pagamento do sinal.",
 fl_name:"Nome",fl_email:"E-mail",fl_phone:"Telefone",opt:"(opcional)",fl_guests:"Hóspedes",fl_msg:"Mensagem",fl_msg_ph:"Hora prevista de chegada, crianças, berço, perguntas…",
 consent:"Aceito que os dados deste formulário sejam usados apenas para responder ao meu pedido.",send:"Enviar pedido",sending:"A enviar…",
 e_req:"Preencha o nome, o e-mail e as datas.",e_mail:"O e-mail não parece válido. Confirme o endereço.",e_dates:"A data de saída tem de ser depois da data de entrada.",e_consent:"Falta aceitar o uso dos dados para responder ao pedido.",e_busy:"Esse período inclui noites já reservadas. Escolha outras datas no calendário.",e_net:"O pedido não foi enviado. Verifique a ligação e tente outra vez.",
-ok_t:"Pedido recebido",ok_p:"Obrigado. Respondemos para o e-mail que indicou, normalmente no próprio dia.",demo:"Pré-visualização: o envio fica ativo quando a chave do formulário for configurada.",
-lc_l:"Localização",lc_t:"Entre a praia e a marina, no lado de Portimão",lc_p:"Rua tranquila, a poucos minutos do passeio marítimo da Praia da Rocha. Supermercado, restaurantes e farmácia nas imediações.",lc_map:"Abrir no Google Maps",
+ok_t:"Pedido recebido",ok_p:"Obrigado. Responderemos para o e-mail indicado.",demo:"Pré-visualização: o envio fica ativo quando a chave do formulário for configurada.",
+lc_l:"Localização",lc_t:"Localização",lc_p:"A 700 metros do areal da Praia da Rocha, com comércio, restauração e farmácia nas proximidades.",lc_map:"Abrir no Google Maps",
 d1:"Praia da Rocha",d2:"Marina de Portimão",d3:"Fortaleza de Santa Catarina",d4:"Praia dos Três Castelos",d5:"Centro de Portimão",d6:"Aeroporto de Faro",d_approx:"≈ 1,3 km",
-ft_also:"Também em",ft_follow:"Siga-nos",ft_credit:"Fotografia aérea e site por",
+ft_also:"Também em",ft_follow:"Siga-nos",ft_credit:"Fotografia aérea e site:",
 cap:["Sala","Sala e cozinha","Varanda","Quarto","Cozinha","Zona de refeições","Quarto","Varanda à noite"],subj:"Pedido de reserva"},
-en:{sb_t:"Book direct, no platform fees",sb_b:"See dates & book",lc1:"Clube Praia da Rocha III complex",lc2:"Praia da Rocha",lc3:"Três Castelos beach",lc4:"Portimão, the river and the marina",lc5:"Praia da Rocha and the marina",hero_k:"Praia da Rocha · Portimão",chip1:"Book direct, no platform fees",chip2:"Up to 4 guests",chip3:"Parking included",q_go:"Check availability",nav_apt:"The apartment",nav_photos:"Photos",nav_avail:"Availability",nav_loc:"Location",nav_book:"Book",
-hero_t:"A one-bedroom flat a seven-minute walk from Praia da Rocha",hero_p:"Holiday apartment in Portimão, in a gated complex with 24-hour security and parking. Beach, restaurants and marina all within walking distance.",hero_c1:"See free dates",hero_c2:"See photos",
+en:{lc_s:"Clube Praia da Rocha III complex, Portimão.",bk_s:"Book direct, with no booking-platform fees.",av_s:"Choose the dates of your stay.",apt_s:"A one-bedroom apartment 700 metres from Praia da Rocha, in a private complex in Portimão.",ft_al:"Licence 114540/AL",ch3_p:"Furnished, with a green wall.",ch3_t:"Balcony",ch2_p:"Double bed, opening onto the balcony.",ch2_t:"Bedroom",ch1_p:"Open plan, with a dining table and sofa bed.",ch1_t:"Living room and kitchen",sp_al:"Licence",sp_beach_v:"700 m",sp_beach:"Beach",sp_out_v:"Furnished balcony with a green wall",sp_out:"Outdoor",sp_bath_v:"1, with bathtub",sp_bath:"Bathroom",sp_beds_v:"1 double bed and 1 sofa bed",sp_beds:"Beds",sp_cap_v:"up to 4 guests",sp_cap:"Sleeps",sp_area_v:"46 m²",sp_area:"Size",apt_p:"Open-plan living room and kitchen, a double bedroom, a bathroom with bathtub and a furnished balcony with a green wall. The complex has 24-hour security and parking.",hero_s:"One-bedroom apartment at Praia da Rocha, Portimão",d_note:"Distances are approximate.",apt_p0:"It is 46 m² and sleeps up to four: a double bed in the bedroom and a sofa bed in the living room. The bathroom has a bathtub.",sb_t:"Book direct, no platform fees",sb_b:"Book",lc1:"Clube Praia da Rocha III complex",lc2:"Praia da Rocha",lc3:"Três Castelos beach",lc4:"Portimão, the river and the marina",lc5:"Praia da Rocha and the marina",hero_k:"Praia da Rocha · Portimão",chip1:"Book direct, no platform fees",chip2:"Up to 4 guests",chip3:"Parking included",q_go:"Check availability",nav_apt:"The apartment",nav_photos:"Photos",nav_avail:"Availability",nav_loc:"Location",nav_book:"Book",
+hero_t:"By the Beach",hero_p:"It is in the Clube Praia da Rocha III complex in Portimão, which has 24-hour security and parking. The beach, the restaurants and the marina are all walkable.",hero_c1:"Book",hero_c2:"Check availability",
 f_area:"of living space",f_guests:"guests maximum",f_beds:"double bed and sofa bed",f_bath:"bathroom with bathtub",f_terr_b:"Balcony",f_terr:"small, with a green wall",f_beach:"to the sand",
-apt_l:"The apartment",apt_t:"A bright living room, a quiet bedroom and a small balcony for the evening",
-apt_p1:"The living room opens onto the kitchen, with a dining table for two and a corner sofa that becomes a bed. The bedroom has a double bed and opens straight onto a small balcony with room for two chairs and a low table, and a green wall for privacy.",
-apt_p2:"The kitchen is set up for proper meals: hob, fridge-freezer, microwave, toaster and kettle. The flat also has a washing machine, and bed linen and towels are included. Travel cot available on request.",
-am_t:"What you'll find",am1:"Wi-Fi",am2:"TV",am3:"Equipped kitchen",am4:"Washing machine",am5:"Bathtub",am6:"Hair dryer",am7:"Iron",am8:"Furnished balcony",am9:"Parking",am10:"24 h security",am11:"Bed linen and towels",am12:"Cot on request",al_l:"Local Lodging registration",
-ph_l:"Photos",ph_t:"Every room, exactly as you'll find it",
-av_l:"Availability",av_t:"Pick your arrival and departure dates",av_p:"Crossed-out days are already booked. Tap a free day for arrival and another for departure; the dates carry over to the booking request.",
+apt_l:"The apartment",apt_t:"The apartment",
+apt_p1:"The living room is open to the kitchen, with a table for two and a corner sofa that pulls out into a bed. The bedroom opens onto the balcony, which is small: two chairs and a low table fit, and a green wall blocks the view from next door.",
+apt_p2:"The kitchen has a hob, a fridge-freezer, a microwave, a toaster and a kettle. There is also a washing machine. Bed linen and towels are included, and a travel cot is available if you ask.",
+am_t:"Amenities",am1:"Wi-Fi",am2:"TV",am3:"Equipped kitchen",am4:"Washing machine",am5:"Bathtub",am6:"Hair dryer",am7:"Iron",am8:"Furnished balcony",am9:"Parking",am10:"24 h security",am11:"Bed linen and towels",am12:"Cot on request",al_l:"Local Lodging registration",
+ph_l:"Photos",ph_t:"Photographs",
+av_l:"Availability",av_t:"Availability",av_p:"Select your arrival and departure dates.",
 lg_free:"Free",lg_booked:"Booked",lg_sel:"Your dates",ci:"Arrival",co:"Departure",pick_go:"Request these dates",pick_clear:"Clear dates",
 pick_hint:"Pick your arrival day on the calendar.",pick_hint2:"Now pick your departure day.",nights1:"night",nightsN:"nights",clash:"Some nights in between are booked. Pick another period.",upd:"Calendar updated on",
-bk_l:"Booking request",bk_t:"Book directly with us",bk_p:"Booking direct avoids platform fees. Send your request and we'll reply with the final price for your dates.",
+bk_l:"Booking request",bk_t:"Bookings",bk_p:"Tell us your dates and the number of guests. We confirm availability and the price of your stay by email; the booking is secured with a deposit.",
 st1:"Send your request with dates and number of guests.",st2:"We reply by email with confirmed availability and price.",st3:"Your booking is secured once the deposit is paid.",
 fl_name:"Name",fl_email:"Email",fl_phone:"Phone",opt:"(optional)",fl_guests:"Guests",fl_msg:"Message",fl_msg_ph:"Expected arrival time, children, cot, questions…",
 consent:"I agree that the details in this form are used only to reply to my request.",send:"Send request",sending:"Sending…",
 e_req:"Please fill in your name, email and dates.",e_mail:"That email doesn't look right. Please check it.",e_dates:"Departure must be after arrival.",e_consent:"Please agree to the use of your details so we can reply.",e_busy:"That period includes booked nights. Please pick other dates on the calendar.",e_net:"The request wasn't sent. Check your connection and try again.",
-ok_t:"Request received",ok_p:"Thank you. We'll reply to the email you gave, usually the same day.",demo:"Preview: sending goes live once the form key is set up.",
-lc_l:"Location",lc_t:"Between the beach and the marina, on the Portimão side",lc_p:"A quiet street a few minutes from the Praia da Rocha promenade. Supermarket, restaurants and pharmacy nearby.",lc_map:"Open in Google Maps",
+ok_t:"Request received",ok_p:"Thank you. We will reply to the email address provided.",demo:"Preview: sending goes live once the form key is set up.",
+lc_l:"Location",lc_t:"Location",lc_p:"700 metres from the beach at Praia da Rocha, with shops, restaurants and a pharmacy nearby.",lc_map:"Open in Google Maps",
 d1:"Praia da Rocha beach",d2:"Portimão Marina",d3:"Santa Catarina Fortress",d4:"Três Castelos beach",d5:"Portimão town centre",d6:"Faro Airport",d_approx:"≈ 1.3 km",
-ft_also:"Also on",ft_follow:"Follow us",ft_credit:"Aerial photo and website by",
+ft_also:"Also on",ft_follow:"Follow us",ft_credit:"Aerial photography and website:",
 cap:["Living room","Living room and kitchen","Balcony","Bedroom","Kitchen","Dining area","Bedroom","Balcony at night"],subj:"Booking request"},
-es:{sb_t:"Reserva directa, sin comisiones",sb_b:"Ver fechas y reservar",lc1:"Complejo Clube Praia da Rocha III",lc2:"Praia da Rocha",lc3:"Playa de Três Castelos",lc4:"Portimão, el río y el puerto deportivo",lc5:"Praia da Rocha y el puerto deportivo",hero_k:"Praia da Rocha · Portimão",chip1:"Reserva directa, sin comisiones",chip2:"Hasta 4 huéspedes",chip3:"Aparcamiento incluido",q_go:"Ver disponibilidad",nav_apt:"El apartamento",nav_photos:"Fotos",nav_avail:"Disponibilidad",nav_loc:"Ubicación",nav_book:"Reservar",
-hero_t:"Un apartamento de un dormitorio a siete minutos a pie de la Praia da Rocha",hero_p:"Apartamento vacacional en Portimão, en un complejo cerrado con seguridad 24 horas y aparcamiento. Playa, restaurantes y puerto deportivo, todo a pie.",hero_c1:"Ver fechas libres",hero_c2:"Ver fotos",
+es:{lc_s:"Complejo Clube Praia da Rocha III, Portimão.",bk_s:"Reserve directamente, sin comisiones de intermediarios.",av_s:"Elija las fechas de su estancia.",apt_s:"Un apartamento de un dormitorio a 700 metros de la Praia da Rocha, en un complejo privado en Portimão.",ft_al:"AL 114540/AL",ch3_p:"Amueblado, con jardín vertical.",ch3_t:"Balcón",ch2_p:"Cama de matrimonio, con salida al balcón.",ch2_t:"Dormitorio",ch1_p:"Espacio abierto con mesa de comedor y sofá cama.",ch1_t:"Salón y cocina",sp_al:"Registro AL",sp_beach_v:"700 m",sp_beach:"Playa",sp_out_v:"Balcón amueblado con jardín vertical",sp_out:"Exterior",sp_bath_v:"1, con bañera",sp_bath:"Baño",sp_beds_v:"1 cama de matrimonio y 1 sofá cama",sp_beds:"Camas",sp_cap_v:"hasta 4 huéspedes",sp_cap:"Capacidad",sp_area_v:"46 m²",sp_area:"Superficie",apt_p:"Salón y cocina abiertos, dormitorio de matrimonio, baño con bañera y un balcón amueblado con jardín vertical. El complejo tiene seguridad 24 horas y aparcamiento.",hero_s:"Apartamento de un dormitorio en la Praia da Rocha, Portimão",d_note:"Distancias aproximadas.",apt_p0:"Tiene 46 m² y caben hasta cuatro personas: cama de matrimonio en el dormitorio y sofá cama en el salón. El baño tiene bañera.",sb_t:"Reserva directa, sin comisiones",sb_b:"Reservar",lc1:"Complejo Clube Praia da Rocha III",lc2:"Praia da Rocha",lc3:"Playa de Três Castelos",lc4:"Portimão, el río y el puerto deportivo",lc5:"Praia da Rocha y el puerto deportivo",hero_k:"Praia da Rocha · Portimão",chip1:"Reserva directa, sin comisiones",chip2:"Hasta 4 huéspedes",chip3:"Aparcamiento incluido",q_go:"Ver disponibilidad",nav_apt:"El apartamento",nav_photos:"Fotos",nav_avail:"Disponibilidad",nav_loc:"Ubicación",nav_book:"Reservar",
+hero_t:"By the Beach",hero_p:"Está en el complejo Clube Praia da Rocha III, en Portimão, con seguridad 24 horas y aparcamiento. A la playa, a los restaurantes y al puerto deportivo se va andando.",hero_c1:"Reservar",hero_c2:"Ver disponibilidad",
 f_area:"de superficie",f_guests:"huéspedes como máximo",f_beds:"cama doble y sofá cama",f_bath:"baño con bañera",f_terr_b:"Balcón",f_terr:"pequeño, con jardín vertical",f_beach:"hasta la arena",
-apt_l:"El apartamento",apt_t:"Salón luminoso, dormitorio tranquilo y un pequeño balcón para el final del día",
-apt_p1:"El salón se abre a la cocina, con mesa de comedor para dos y un sofá rinconero que se convierte en cama. El dormitorio tiene cama doble y salida directa a un pequeño balcón con sitio para dos sillones y una mesa baja, y un jardín vertical que da intimidad.",
-apt_p2:"La cocina está equipada para cocinar de verdad: placa, frigorífico con congelador, microondas, tostadora y hervidor. El apartamento tiene además lavadora, y la ropa de cama y las toallas están incluidas. Cuna de viaje bajo petición.",
-am_t:"Qué encontrará",am1:"Wi-Fi",am2:"Televisión",am3:"Cocina equipada",am4:"Lavadora",am5:"Bañera",am6:"Secador de pelo",am7:"Plancha",am8:"Balcón amueblado",am9:"Aparcamiento",am10:"Seguridad 24 h",am11:"Ropa de cama y toallas",am12:"Cuna bajo petición",al_l:"Registro de Alojamiento Local",
-ph_l:"Fotos",ph_t:"Cada estancia, tal como la encontrará",
-av_l:"Disponibilidad",av_t:"Elija la fecha de llegada y la de salida",av_p:"Los días tachados ya están reservados. Toque un día libre para la llegada y otro para la salida; las fechas pasan a la solicitud de reserva.",
+apt_l:"El apartamento",apt_t:"El apartamento",
+apt_p1:"El salón está abierto a la cocina, con mesa para dos y un sofá rinconero que se hace cama. Del dormitorio se sale al balcón, que es pequeño: caben dos sillas y una mesa baja, y el jardín vertical tapa la vista de los vecinos.",
+apt_p2:"En la cocina hay placa, frigorífico con congelador, microondas, tostadora y hervidor. También hay lavadora. La ropa de cama y las toallas están incluidas, y hay cuna de viaje si la pide.",
+am_t:"Equipamiento",am1:"Wi-Fi",am2:"Televisión",am3:"Cocina equipada",am4:"Lavadora",am5:"Bañera",am6:"Secador de pelo",am7:"Plancha",am8:"Balcón amueblado",am9:"Aparcamiento",am10:"Seguridad 24 h",am11:"Ropa de cama y toallas",am12:"Cuna bajo petición",al_l:"Registro de Alojamiento Local",
+ph_l:"Fotos",ph_t:"Fotografías",
+av_l:"Disponibilidad",av_t:"Disponibilidad",av_p:"Seleccione la fecha de llegada y la de salida.",
 lg_free:"Libre",lg_booked:"Reservado",lg_sel:"Sus fechas",ci:"Llegada",co:"Salida",pick_go:"Solicitar estas fechas",pick_clear:"Borrar fechas",
 pick_hint:"Elija el día de llegada en el calendario.",pick_hint2:"Ahora elija el día de salida.",nights1:"noche",nightsN:"noches",clash:"Hay noches reservadas en medio. Elija otro periodo.",upd:"Calendario actualizado el",
-bk_l:"Solicitud de reserva",bk_t:"Reserve directamente con nosotros",bk_p:"Reservar directamente evita las comisiones de las plataformas. Envíe la solicitud y le respondemos con el precio final para sus fechas.",
+bk_l:"Solicitud de reserva",bk_t:"Reservas",bk_p:"Indique las fechas y el número de huéspedes. Le confirmamos la disponibilidad y el precio de la estancia por e-mail; la reserva queda garantizada con el pago de una señal.",
 st1:"Envía la solicitud con las fechas y el número de personas.",st2:"Respondemos por correo con la disponibilidad confirmada y el precio.",st3:"La reserva queda confirmada con el pago de la señal.",
 fl_name:"Nombre",fl_email:"Correo electrónico",fl_phone:"Teléfono",opt:"(opcional)",fl_guests:"Huéspedes",fl_msg:"Mensaje",fl_msg_ph:"Hora prevista de llegada, niños, cuna, preguntas…",
 consent:"Acepto que los datos de este formulario se usen solo para responder a mi solicitud.",send:"Enviar solicitud",sending:"Enviando…",
 e_req:"Rellene el nombre, el correo y las fechas.",e_mail:"El correo no parece válido. Revíselo.",e_dates:"La salida debe ser posterior a la llegada.",e_consent:"Falta aceptar el uso de los datos para responder a la solicitud.",e_busy:"Ese periodo incluye noches reservadas. Elija otras fechas en el calendario.",e_net:"La solicitud no se ha enviado. Compruebe la conexión e inténtelo de nuevo.",
-ok_t:"Solicitud recibida",ok_p:"Gracias. Le responderemos al correo indicado, normalmente el mismo día.",demo:"Vista previa: el envío se activa cuando se configure la clave del formulario.",
-lc_l:"Ubicación",lc_t:"Entre la playa y el puerto deportivo, del lado de Portimão",lc_p:"Calle tranquila a pocos minutos del paseo marítimo de la Praia da Rocha. Supermercado, restaurantes y farmacia cerca.",lc_map:"Abrir en Google Maps",
+ok_t:"Solicitud recibida",ok_p:"Gracias. Le responderemos al e-mail indicado.",demo:"Vista previa: el envío se activa cuando se configure la clave del formulario.",
+lc_l:"Ubicación",lc_t:"Ubicación",lc_p:"A 700 metros de la playa de la Praia da Rocha, con comercios, restaurantes y farmacia cerca.",lc_map:"Abrir en Google Maps",
 d1:"Praia da Rocha",d2:"Puerto deportivo de Portimão",d3:"Fortaleza de Santa Catarina",d4:"Playa dos Três Castelos",d5:"Centro de Portimão",d6:"Aeropuerto de Faro",d_approx:"≈ 1,3 km",
-ft_also:"También en",ft_follow:"Síganos",ft_credit:"Fotografía aérea y web por",
+ft_also:"También en",ft_follow:"Síguenos",ft_credit:"Fotografía aérea y web:",
 cap:["Salón","Salón y cocina","Balcón","Dormitorio","Cocina","Comedor","Dormitorio","Balcón de noche"],subj:"Solicitud de reserva"}
 };
 const LOCALES={pt:"pt-PT",en:"en-GB",es:"es-ES"};
@@ -555,17 +476,18 @@ try{const s=localStorage.getItem("btb-lang");if(T[s])lang=s;else{const n=(naviga
 const t=k=>T[lang][k]??T.pt[k]??k;
 const $=id=>document.getElementById(id);
 
-/* ---------- gallery ---------- */
+
 const PHOTOS=["sala-jantar","sala-cozinha","varanda","quarto","cozinha","sala","quarto-2","varanda-noite"];
 const gal=$("gallery");
+function devWatch(b){}
 function renderGallery(){
   gal.innerHTML="";
   PHOTOS.forEach((p,i)=>{
     const b=document.createElement("button");b.type="button";
-    b.className=i===0?"g1":(i===PHOTOS.length-1?"gw":"");
+    b.className="g";
     b.setAttribute("aria-label",t("cap")[i]);
-    b.innerHTML=`<img src="img/${p}.jpg" alt="${t("cap")[i]}" loading="${i<3?"eager":"lazy"}"><span class="cap">${t("cap")[i]}</span>`;
-    b.addEventListener("click",()=>openLb(i));gal.appendChild(b);
+    b.innerHTML=`<img src="img/${p}.jpg" alt="${t("cap")[i]}" loading="${i<3?"eager":"lazy"}">`;
+    b.addEventListener("click",()=>openLb(i));gal.appendChild(b);devWatch(b);
   });
 }
 let lbI=0;const lb=$("lb");
@@ -580,7 +502,7 @@ document.addEventListener("keydown",e=>{if(lb.hidden)return;if(e.key==="Escape")
 let tx=0;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
 lb.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)(d>0?$("lbPrev"):$("lbNext")).click();});
 
-/* ---------- availability calendar ---------- */
+
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const parse=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d);};
 const addDays=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
@@ -595,7 +517,7 @@ function nightsFree(a,b){for(let d=a;d<b;d=addDays(d,1))if(booked.has(iso(d)))re
 function fmt(d,opt){return d?new Intl.DateTimeFormat(LOCALES[lang],opt||{day:"numeric",month:"short",year:"numeric"}).format(d):"—";}
 function renderCal(){
   const box=$("months");box.innerHTML="";
-  const dows=[...Array(7)].map((_,i)=>new Intl.DateTimeFormat(LOCALES[lang],{weekday:"short"}).format(new Date(2024,0,1+i)).replace(".",""));
+  const dows=[...Array(7)].map((_,i)=>new Intl.DateTimeFormat(LOCALES[lang],{weekday:"short"}).format(new Date(2024,0,1+i)).replace(".","").slice(0,3));
   for(let m=0;m<2;m++){
     const first=new Date(view.getFullYear(),view.getMonth()+m,1);
     const wrap=document.createElement("div");wrap.className="month";
@@ -658,7 +580,7 @@ $("pickClear").onclick=()=>{selIn=selOut=null;clash=false;syncForm();renderCal()
 $("checkin").min=iso(today);$("checkout").min=iso(addDays(today,1));
 
 
-/* ---------- quick search on the hero ---------- */
+
 $("qIn").min=iso(today);$("qOut").min=iso(addDays(today,1));
 $("qIn").addEventListener("change",()=>{if($("qIn").value){const n=addDays(parse($("qIn").value),1);$("qOut").min=iso(n);if(!$("qOut").value||parse($("qOut").value)<=parse($("qIn").value))$("qOut").value=iso(addDays(parse($("qIn").value),7));}});
 $("quick").addEventListener("submit",e=>{
@@ -674,7 +596,7 @@ $("quick").addEventListener("submit",e=>{
   document.getElementById("disponibilidade").scrollIntoView({behavior:"smooth"});
 });
 
-/* ---------- booking form ---------- */
+
 const form=$("form"),stat=$("status");
 function err(k){stat.className="status err";stat.textContent=t(k);}
 form.addEventListener("submit",async e=>{
@@ -699,7 +621,7 @@ form.addEventListener("submit",async e=>{
   }catch(_){btn.disabled=false;btn.textContent=t("send");err("e_net");}
 });
 
-/* ---------- language ---------- */
+
 function applyLang(){
   document.documentElement.lang=LOCALES[lang];
   document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=t(el.dataset.i);});
@@ -714,7 +636,7 @@ loadAvailability(JSON.parse($("fallback-availability").textContent));
 applyLang();
 fetch(AVAILABILITY_URL,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{loadAvailability(d);renderCal();}).catch(()=>{});
 
-/* ---------- hero video (loads only if motion is allowed) ---------- */
+
 (function(){
   var v=document.querySelector('.hero-vid'); if(!v) return;
   var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -727,7 +649,7 @@ fetch(AVAILABILITY_URL,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject(
   var p=v.play(); if(p&&p.catch) p.catch(function(){});
 })();
 
-/* ---------- location photos: gentle slideshow ---------- */
+
 (function(){
   var box=document.getElementById('locShow'); if(!box) return;
   var imgs=[].slice.call(box.querySelectorAll('img')), cap=document.getElementById('locCap'), i=0, timer=null;
@@ -740,7 +662,7 @@ fetch(AVAILABILITY_URL,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject(
   box.addEventListener('click',function(){show((i+1)%imgs.length);stop();start()});
 })();
 
-/* ---------- sticky booking bar on phones ---------- */
+
 (function(){
   var bar=document.getElementById('sbar'),hero=document.querySelector('.hero'),form=document.getElementById('reservar');
   if(!bar||!hero||!form||!('IntersectionObserver' in window)) return;
@@ -750,6 +672,21 @@ fetch(AVAILABILITY_URL,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject(
   new IntersectionObserver(function(e){formIn=e[0].isIntersecting;upd()},{rootMargin:'0px 0px -30% 0px'}).observe(form);
 })();
 
+
+(function(){
+  var bar=document.getElementById('bar'),hero=document.querySelector('.hero');
+  
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=[].slice.call(document.querySelectorAll('.rvw'));
+  if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.25});
+    els.forEach(function(e){io.observe(e)});
+    requestAnimationFrame(function(){hero.classList.add('in')});}
+  if(rm) return;
+  var par=[].slice.call(document.querySelectorAll('[data-par]')),tick=false;
+  function move(){tick=false;var vh=innerHeight;par.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var k=(r.top+r.height/2-vh/2)/vh;im.style.transform='translate3d(0,'+(k*-6).toFixed(2)+'%,0)'})}
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(move)}},{passive:true});move();
+})();
 </script>
 </body>
 </html>
