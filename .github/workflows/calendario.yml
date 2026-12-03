@@ -2,7 +2,7 @@ name: Atualizar calendário
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # de 3 em 3 horas
+    - cron: "23 */3 * * *"   # de 3 em 3 horas
   workflow_dispatch:         # botão "Run workflow" para correr à mão
 
 permissions:
