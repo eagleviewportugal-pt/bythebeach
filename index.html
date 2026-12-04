@@ -82,6 +82,9 @@ p{margin:0}
 .hero{position:relative;margin:0 auto;width:calc(100% - 2*max(24px,5vw));max-width:1360px;aspect-ratio:16/8.4;max-height:80vh;background:#cdd5d6 url("img/hero-poster.jpg") 55% 50%/cover no-repeat;overflow:hidden}
 .hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%;opacity:0;transition:opacity 1.2s ease}
 .hero-vid.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(0,0,0,.28),rgba(0,0,0,.1) 22%,rgba(0,0,0,0) 45%);pointer-events:none}
+.hero-mark{position:absolute;left:50%;top:50%;height:clamp(76px,9vw,128px);width:auto;transform:translate(-50%,-50%);opacity:.8;filter:drop-shadow(0 0 18px rgba(0,0,0,.35)) drop-shadow(0 1px 3px rgba(0,0,0,.25));z-index:1;pointer-events:none;animation:markin 1.6s cubic-bezier(.2,.7,.1,1) .3s both}
+@keyframes markin{from{opacity:0;transform:translate(-50%,-46%)}to{opacity:.8;transform:translate(-50%,-50%)}}
 @media (max-width:760px){.hero{aspect-ratio:4/3.4;max-height:none}}
 
 .mark{display:flex;justify-content:center;padding-block:clamp(48px,7vw,88px) clamp(8px,2vw,24px)}
@@ -235,6 +238,7 @@ footer a:hover{color:var(--ink)}
 <main id="top">
   <div class="hero">
     <video class="hero-vid" muted loop playsinline preload="none" aria-hidden="true" poster="img/hero-poster.jpg"></video>
+    <img class="hero-mark" src="img/arco-branco.svg" alt="" aria-hidden="true">
   </div>
   <div class="mark"><img src="img/logo-bythebeach.svg" alt="By the Beach · Praia da Rocha, Portimão" width="720" height="330"></div>
   <div hidden><form class="quick" id="quick" aria-label="Ver disponibilidade">
