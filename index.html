@@ -62,7 +62,11 @@ p{margin:0}
 /* header */
 .bar{position:sticky;top:0;z-index:40;background:var(--salt);padding-top:env(safe-area-inset-top,0px)}
 .bar .wrap{display:flex;align-items:center;gap:28px;min-height:76px;max-width:1360px}
-.brand{text-decoration:none;font-weight:300;font-size:1.05rem;letter-spacing:.24em;text-transform:lowercase;white-space:nowrap}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{height:44px;width:auto;display:block}
+@media (max-width:460px){.brand img{height:38px}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .brand img{filter:invert(1) hue-rotate(180deg) brightness(1.15)}}
+:root[data-theme="dark"] .brand img{filter:invert(1) hue-rotate(180deg) brightness(1.15)}
 .nav{display:flex;gap:26px;margin-left:24px}
 .nav a,.bar .book{text-decoration:none;text-transform:uppercase;letter-spacing:.16em;font-size:.7rem;font-weight:400;color:var(--fog);transition:color .3s ease}
 .nav a:hover,.bar .book:hover{color:var(--ink)}
@@ -71,7 +75,7 @@ p{margin:0}
 .langs button[aria-pressed="true"]{color:var(--ink)}
 .bar .book{color:var(--ink);margin-left:12px}
 @media (max-width:980px){.nav{display:none}}
-@media (max-width:460px){.brand{font-size:.9rem;letter-spacing:.22em}.bar .wrap{gap:12px}}
+@media (max-width:460px){.bar .wrap{gap:12px}}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 30px;font:400 .72rem var(--body);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);cursor:pointer;transition:background .3s ease,color .3s ease}
 .btn:hover{background:var(--ink);color:var(--salt)}
@@ -219,7 +223,7 @@ footer a:hover{color:var(--ink)}
 <body>
 <header class="bar" id="bar">
   <div class="wrap">
-    <a class="brand" href="#top">By the Beach</a>
+    <a class="brand" href="#top" aria-label="By the Beach"><img src="img/marca-barra.svg" alt="by the beach" width="526" height="144"></a>
     <nav class="nav" aria-label="Secções">
       <a href="#apartamento" data-i="nav_apt">O apartamento</a>
       <a href="#fotografias" data-i="nav_photos">Fotos</a>
